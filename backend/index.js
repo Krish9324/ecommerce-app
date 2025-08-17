@@ -9,7 +9,7 @@ const path = require('path')
 
 
 const corsOptions = {
-    origin: 'https://website-frontend-9gcc.onrender.com', 
+    origin: 'http://localhost:5173', 
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     
     credentials: true, 
@@ -29,6 +29,7 @@ app.use("/api/v1/user", userRoutes);
 app.use("/api/v1/admin",adminRoutes);
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 app.use(express.static(path.join(__dirname, 'build'))); 
+
 
 
 app.get('*', (req, res) => {
